@@ -78,3 +78,9 @@ The following screenshots document the manual tests performed on the game:
 
 - Scores are saved locally in `scores.txt`, which is created when the game records its first winning result.
 - This repository contains the Java source code and project documentation. No prebuilt binaries are included.
+
+- 
+### Manual Test Evidence
+
+![Manual Test Evidence](manual-test-evidence.png)
+
