@@ -1,0 +1,16 @@
+# Java build output
+/build/
+/dist/
+/out/
+*.class
+*.jar
+
+# Runtime data
+scores.txt
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
